@@ -5,7 +5,6 @@ title = 'ኒዮቪምን ስለማቀናበር'
 tags = ["termux", "intro", "linux-tools", "amharic"]
 categories = ["neovim-tutorial"]
 +++
-`{{< viewcount >}}`
 
 
 # ኒዮቪምን በተርመክስ ላይ ስለማቀናበር

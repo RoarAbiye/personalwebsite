@@ -5,7 +5,6 @@ title = 'ስለተርመክስ'
 tags = ["termux", "intro", "linux-tools", "amharic"]
 categories = ["termux-tutorial"]
 +++
-`{{< viewcount >}}`
 
 
 ተርመክስ: ሊኑክስ ሲስተም በአንድሮይድ
