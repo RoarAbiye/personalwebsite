@@ -1,26 +1,11 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?>
-<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
-  <channel>
-    <title>[∅:0] void.zero</title>
-    <link>http://localhost:1313/</link>
-    <description>Recent content on [∅:0] void.zero</description>
-    <generator>Hugo</generator>
-    <language>en</language>
-    <lastBuildDate>Mon, 23 Nov 2026 22:40:00 +0300</lastBuildDate>
-    <atom:link href="http://localhost:1313/index.xml" rel="self" type="application/rss+xml" />
-    <item>
-      <title>Testing the Single Page Layout</title>
-      <link>http://localhost:1313/single/</link>
-      <pubDate>Mon, 23 Nov 2026 22:40:00 +0300</pubDate>
-      <guid>http://localhost:1313/single/</guid>
-      <description>&lt;p&gt;This is an introductory paragraph to check line height, readable column width, and default body font rendering on a single page.&lt;/p&gt;
-&lt;h2 id=&#34;section-heading-h2&#34;&gt;Section Heading (H2)&lt;/h2&gt;
-&lt;p&gt;Here is a paragraph with &lt;strong&gt;bold text&lt;/strong&gt;, &lt;em&gt;italic text&lt;/em&gt;, &lt;code&gt;inline code&lt;/code&gt;, and a &lt;a href=&#34;https://gohugo.io/&#34;&gt;sample link&lt;/a&gt;.&lt;/p&gt;
-&lt;h3 id=&#34;subheading-h3&#34;&gt;Subheading (H3)&lt;/h3&gt;
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>[∅:0] void.zero</title><link>https://void.zero.et/</link><description>Recent content on [∅:0] void.zero</description><generator>Hugo</generator><language>en</language><lastBuildDate>Mon, 23 Nov 2026 22:40:00 +0300</lastBuildDate><atom:link href="https://void.zero.et/index.xml" rel="self" type="application/rss+xml"/><item><title>Testing the Single Page Layout</title><link>https://void.zero.et/single/</link><pubDate>Mon, 23 Nov 2026 22:40:00 +0300</pubDate><guid>https://void.zero.et/single/</guid><description>&lt;p&gt;This is an introductory paragraph to check line height, readable column width, and default body font rendering on a single page.&lt;/p&gt;
+&lt;h2 id="section-heading-h2"&gt;Section Heading (H2)&lt;/h2&gt;
+&lt;p&gt;Here is a paragraph with &lt;strong&gt;bold text&lt;/strong&gt;, &lt;em&gt;italic text&lt;/em&gt;, &lt;code&gt;inline code&lt;/code&gt;, and a &lt;a href="https://gohugo.io/"&gt;sample link&lt;/a&gt;.&lt;/p&gt;
+&lt;h3 id="subheading-h3"&gt;Subheading (H3)&lt;/h3&gt;
 &lt;blockquote&gt;
 &lt;p&gt;&amp;ldquo;Simplicity is about subtracting the obvious and adding the meaningful.&amp;rdquo; — John Maeda&lt;/p&gt;
 &lt;/blockquote&gt;
-&lt;h4 id=&#34;lists&#34;&gt;Lists&lt;/h4&gt;
+&lt;h4 id="lists"&gt;Lists&lt;/h4&gt;
 &lt;ul&gt;
 &lt;li&gt;First unordered item&lt;/li&gt;
 &lt;li&gt;Second unordered item with a nested point
@@ -35,97 +20,31 @@
 &lt;li&gt;Second numbered step&lt;/li&gt;
 &lt;li&gt;Third numbered step&lt;/li&gt;
 &lt;/ol&gt;
-&lt;h4 id=&#34;code-block&#34;&gt;Code Block&lt;/h4&gt;
-&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;&#34;&gt;&lt;code class=&#34;language-python&#34; data-lang=&#34;python&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#66d9ef&#34;&gt;def&lt;/span&gt; &lt;span style=&#34;color:#a6e22e&#34;&gt;greet&lt;/span&gt;(name: str) &lt;span style=&#34;color:#f92672&#34;&gt;-&amp;gt;&lt;/span&gt; str:
-&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    &lt;span style=&#34;color:#66d9ef&#34;&gt;return&lt;/span&gt; &lt;span style=&#34;color:#e6db74&#34;&gt;f&lt;/span&gt;&lt;span style=&#34;color:#e6db74&#34;&gt;&amp;#34;Hello, &lt;/span&gt;&lt;span style=&#34;color:#e6db74&#34;&gt;{&lt;/span&gt;name&lt;span style=&#34;color:#e6db74&#34;&gt;}&lt;/span&gt;&lt;span style=&#34;color:#e6db74&#34;&gt;!&amp;#34;&lt;/span&gt;
-&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;
-&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;print(greet(&lt;span style=&#34;color:#e6db74&#34;&gt;&amp;#34;Hugo&amp;#34;&lt;/span&gt;))
-&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;</description>
-    </item>
-    <item>
-      <title>I Hate TikTok</title>
-      <link>http://localhost:1313/blog/tiktokcoffee/</link>
-      <pubDate>Sat, 21 Nov 2026 17:05:06 +0000</pubDate>
-      <guid>http://localhost:1313/blog/tiktokcoffee/</guid>
-      <description>&lt;h1 id=&#34;the-coffee-shop&#34;&gt;The Coffee Shop&lt;/h1&gt;
-&lt;p&gt;I’m sitting at a local coffee shop that is very small,only about five chairs. It’s a quiet place; you know the usual: all you hear are the coffee cups clinking, the coffee being poured, or random chatter asking for prices and change and whatnot. But today, there is a new noise that has entered the playlist of this classic ASMR &amp;ldquo;coffee-shop noise.&amp;rdquo; Fucking TikTok noise. It disturbs me, and you hear it everywhere, too&amp;ndash;in the taxi, the hospital, even when you are in somebody’s office waiting for your turn, where you are supposed to be quiet and professional. There will be somebody next to you blasting that shit like it’s just normal. WTF. Since when did we even allow people to play anything on their loudspeakers unless the situation called for it? I remember when it was not &amp;ldquo;cool&amp;rdquo; to just play music or anything in public places. We used to put on headsets to play anything unless the person next to us wanted to hear it too&amp;ndash;and even then, we would check on everyone (or maybe that was just me and my social anxiety) to see if we were making them uncomfortable.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>ለምን ተርሚናል ይመረጣል</title>
-      <link>http://localhost:1313/blog/why-terminal/</link>
-      <pubDate>Sun, 26 Jan 2025 11:00:50 +0300</pubDate>
-      <guid>http://localhost:1313/blog/why-terminal/</guid>
-      <description>&lt;p&gt;የኮማንድ ላይን ኢንተርፌስ (CLI) ለመጀመሪያ ጊዜ አስፈሪ ሊመስል ይችላል። የለመድነውን የግራፊካል ዩዘር ኢንተርፌስ ቀላል ደሳስ የሚሉ ምስሎች እያደንን የፈለግነውን እየጠቆምን መንካቱ ከCLI አሰራር -በጽሁፍ ከኮምፒውተራችን ጋር ለመግባባት መሞከር-  ጋር ስናነጻጽረው ኋላ ቀር ወይንም አስቸጋሪ መስሎ ሊታየን ይችላል። ነገር ግን የሊኑክስን አቅም በላቀ መልኩ ለመጠቀም CLI መልመድ አስፈላጊነው። ከዝም አልፎ ተደጋጋሚ አንድ አንዳ አይነት የሆኑ ስራዎችን ኡቶሜት በማድረግ የተመቻቸ ስራ እንድንሰራ ያገዘናል። በዚህ አጭር ፅሁፍ የሊኑክስ CLI ላይ መስራት ተመራጭ የሚያደርጉትን ምክንያቶች እናያለን።&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>ኒዮቪምን ስለማቀናበር</title>
-      <link>http://localhost:1313/blog/configuring-neovim/</link>
-      <pubDate>Fri, 24 Jan 2025 11:07:48 +0300</pubDate>
-      <guid>http://localhost:1313/blog/configuring-neovim/</guid>
-      <description>&lt;h1 id=&#34;ኒዮቪምን-በተርመክስ-ላይ-ስለማቀናበር&#34;&gt;ኒዮቪምን በተርመክስ ላይ ስለማቀናበር&lt;/h1&gt;
+&lt;h4 id="code-block"&gt;Code Block&lt;/h4&gt;
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"&gt;&lt;code class="language-python" data-lang="python"&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#66d9ef"&gt;def&lt;/span&gt; &lt;span style="color:#a6e22e"&gt;greet&lt;/span&gt;(name: str) &lt;span style="color:#f92672"&gt;-&amp;gt;&lt;/span&gt; str:
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt; &lt;span style="color:#66d9ef"&gt;return&lt;/span&gt; &lt;span style="color:#e6db74"&gt;f&lt;/span&gt;&lt;span style="color:#e6db74"&gt;&amp;#34;Hello, &lt;/span&gt;&lt;span style="color:#e6db74"&gt;{&lt;/span&gt;name&lt;span style="color:#e6db74"&gt;}&lt;/span&gt;&lt;span style="color:#e6db74"&gt;!&amp;#34;&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;print(greet(&lt;span style="color:#e6db74"&gt;&amp;#34;Hugo&amp;#34;&lt;/span&gt;))
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;</description></item><item><title>I Hate TikTok</title><link>https://void.zero.et/blog/tiktokcoffee/</link><pubDate>Sat, 21 Nov 2026 17:05:06 +0000</pubDate><guid>https://void.zero.et/blog/tiktokcoffee/</guid><description>&lt;h1 id="the-coffee-shop"&gt;The Coffee Shop&lt;/h1&gt;
+&lt;p&gt;I’m sitting at a local coffee shop that is very small,only about five chairs. It’s a quiet place; you know the usual: all you hear are the coffee cups clinking, the coffee being poured, or random chatter asking for prices and change and whatnot. But today, there is a new noise that has entered the playlist of this classic ASMR &amp;ldquo;coffee-shop noise.&amp;rdquo; Fucking TikTok noise. It disturbs me, and you hear it everywhere, too&amp;ndash;in the taxi, the hospital, even when you are in somebody’s office waiting for your turn, where you are supposed to be quiet and professional. There will be somebody next to you blasting that shit like it’s just normal. WTF. Since when did we even allow people to play anything on their loudspeakers unless the situation called for it? I remember when it was not &amp;ldquo;cool&amp;rdquo; to just play music or anything in public places. We used to put on headsets to play anything unless the person next to us wanted to hear it too&amp;ndash;and even then, we would check on everyone (or maybe that was just me and my social anxiety) to see if we were making them uncomfortable.&lt;/p&gt;</description></item><item><title>ለምን ተርሚናል ይመረጣል</title><link>https://void.zero.et/blog/why-terminal/</link><pubDate>Sun, 26 Jan 2025 11:00:50 +0300</pubDate><guid>https://void.zero.et/blog/why-terminal/</guid><description>&lt;p&gt;የኮማንድ ላይን ኢንተርፌስ (CLI) ለመጀመሪያ ጊዜ አስፈሪ ሊመስል ይችላል። የለመድነውን የግራፊካል ዩዘር ኢንተርፌስ ቀላል ደሳስ የሚሉ ምስሎች እያደንን የፈለግነውን እየጠቆምን መንካቱ ከCLI አሰራር -በጽሁፍ ከኮምፒውተራችን ጋር ለመግባባት መሞከር- ጋር ስናነጻጽረው ኋላ ቀር ወይንም አስቸጋሪ መስሎ ሊታየን ይችላል። ነገር ግን የሊኑክስን አቅም በላቀ መልኩ ለመጠቀም CLI መልመድ አስፈላጊነው። ከዝም አልፎ ተደጋጋሚ አንድ አንዳ አይነት የሆኑ ስራዎችን ኡቶሜት በማድረግ የተመቻቸ ስራ እንድንሰራ ያገዘናል። በዚህ አጭር ፅሁፍ የሊኑክስ CLI ላይ መስራት ተመራጭ የሚያደርጉትን ምክንያቶች እናያለን።&lt;/p&gt;</description></item><item><title>ኒዮቪምን ስለማቀናበር</title><link>https://void.zero.et/blog/configuring-neovim/</link><pubDate>Fri, 24 Jan 2025 11:07:48 +0300</pubDate><guid>https://void.zero.et/blog/configuring-neovim/</guid><description>&lt;h1 id="ኒዮቪምን-በተርመክስ-ላይ-ስለማቀናበር"&gt;ኒዮቪምን በተርመክስ ላይ ስለማቀናበር&lt;/h1&gt;
 &lt;p&gt;ኒዮቪምን ከጫንን በኋላ ይለዉን አቅም ለመጠቀም የራስችንን ኮንፊግሬሽን ፋይሎች መጻፍ ይኖርብናል። ለኒዮቪም አንዲስ ከሆንን ወይንም ይራሳችንን ኮንፊግሬሽን ፋይሎች ለመፃፍ ካልፈለግን ሌሎች የሌሎች ሰዎችን ኮንግሬሽን በመውሰድ (ጊትሃብ ላይ በብዛት ማግኘት ይቻላል) መጠቀም እንችላለን።&lt;/p&gt;
-&lt;p&gt;ከዛም ባለፈ የተለያዩ የኒዮቪም ኮንፊግሬሽን ዲስትሪቢውሽኖችን በመጠቀም በቀላሉ መጠቀም መጀመር ይቻላል። እነዚህ የኒዮቪም ዲስትሪቢዉሽኖች በጥንቃቄ የተጻፉና ኒዮቪምን አቅም በጣም አጉልተው ማሳየት የሚችሉ እና ኒቪምን ከጽሁፍ ማስተካከያ (normal text editor) ወደ IDE (Integrated Development Environment) ደረጃ ማድረስ የሚችሉ ናቸው። ነገር ገን የኒዮቪም ኮንፊግሬሽን እራሳችን ስንፅፍ ስለ ኒዮቪም ያለን ግንዛቤ ከፍ ስለሚል እና ከራሳችን የአሰራር ባህሪ ጋር እንዲዋሃድ ማድረግ ስለምንችል ዲስትሪቢውሽኖችን ባንጠቀም የምረጣል።&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>ኒዮቪም ተርመክስ ላይ ስለመጫን</title>
-      <link>http://localhost:1313/blog/neovim-on-termux/</link>
-      <pubDate>Thu, 23 Jan 2025 12:19:39 +0300</pubDate>
-      <guid>http://localhost:1313/blog/neovim-on-termux/</guid>
-      <description>&lt;p&gt;ኒዮቪምን ተርመክስ ላይ ለመጫን ሁለት መንገዶች አሉ። ከተርመክስ የፕሮግራም ቋት ማውረድ እንችላለን። የተርመክስ ተርኒናላችን ላይ &lt;code&gt;pkg i neovim&lt;/code&gt; የሚለውን ኮማንድ በመጠቀም።&lt;/p&gt;
+&lt;p&gt;ከዛም ባለፈ የተለያዩ የኒዮቪም ኮንፊግሬሽን ዲስትሪቢውሽኖችን በመጠቀም በቀላሉ መጠቀም መጀመር ይቻላል። እነዚህ የኒዮቪም ዲስትሪቢዉሽኖች በጥንቃቄ የተጻፉና ኒዮቪምን አቅም በጣም አጉልተው ማሳየት የሚችሉ እና ኒቪምን ከጽሁፍ ማስተካከያ (normal text editor) ወደ IDE (Integrated Development Environment) ደረጃ ማድረስ የሚችሉ ናቸው። ነገር ገን የኒዮቪም ኮንፊግሬሽን እራሳችን ስንፅፍ ስለ ኒዮቪም ያለን ግንዛቤ ከፍ ስለሚል እና ከራሳችን የአሰራር ባህሪ ጋር እንዲዋሃድ ማድረግ ስለምንችል ዲስትሪቢውሽኖችን ባንጠቀም የምረጣል።&lt;/p&gt;</description></item><item><title>ኒዮቪም ተርመክስ ላይ ስለመጫን</title><link>https://void.zero.et/blog/neovim-on-termux/</link><pubDate>Thu, 23 Jan 2025 12:19:39 +0300</pubDate><guid>https://void.zero.et/blog/neovim-on-termux/</guid><description>&lt;p&gt;ኒዮቪምን ተርመክስ ላይ ለመጫን ሁለት መንገዶች አሉ። ከተርመክስ የፕሮግራም ቋት ማውረድ እንችላለን። የተርመክስ ተርኒናላችን ላይ &lt;code&gt;pkg i neovim&lt;/code&gt; የሚለውን ኮማንድ በመጠቀም።&lt;/p&gt;
 &lt;p&gt;በተጨማሪም የኒዮቪምን ሶርስ ኮደ ከጊትሃብ በማውረድ እና በማቀናበር (compile) በማድረግ አዲስ የሆነዉኑ ባህሪያትን (features) ማግኘት እንችላለን። ለተርመክስ እና ለኒዮቪም አዲስ ከሆነን ከተርመክስ ረፖዚቶሪ (ቋት) በማውረድ በንጠቀም ከበቂ በላይ ነው። ከሶርስ በማውረድ እና ኮምፓይል በማደረግ ለመጠቀም ክቅዚህ በታች ያሉትን ኮማዶች መጠቀም እንችላለን።&lt;/p&gt;
-&lt;h3 id=&#34;አስፈላጊ-ፕሮግራሞች&#34;&gt;አስፈላጊ ፕሮግራሞች&lt;/h3&gt;
-&lt;p&gt;ኮምፓይል ከማድረጋችን በፊት አስፈላጊ ነገሮችን ማውረድ እና ሲስተማችን ላይ መጫን ያስፈልገናል። ለምሳሌ &lt;code&gt;git&lt;/code&gt; ሪፖዚቶሪ ክሎን ለማድረግ፣ &lt;code&gt;cmake&lt;/code&gt; ኮምፓይል ለማድረግ እናሌሎች ፕሮግራሞችን መጫን ያስፈልጋል።&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>ስለተርመክስ</title>
-      <link>http://localhost:1313/blog/about-termux/</link>
-      <pubDate>Tue, 21 Jan 2025 06:47:30 +0000</pubDate>
-      <guid>http://localhost:1313/blog/about-termux/</guid>
-      <description>&lt;p&gt;ተርመክስ: ሊኑክስ ሲስተም በአንድሮይድ&lt;/p&gt;
-&lt;h2 id=&#34;ስለሊኑክስ-linux&#34;&gt;ስለሊኑክስ (Linux)&lt;/h2&gt;
+&lt;h3 id="አስፈላጊ-ፕሮግራሞች"&gt;አስፈላጊ ፕሮግራሞች&lt;/h3&gt;
+&lt;p&gt;ኮምፓይል ከማድረጋችን በፊት አስፈላጊ ነገሮችን ማውረድ እና ሲስተማችን ላይ መጫን ያስፈልገናል። ለምሳሌ &lt;code&gt;git&lt;/code&gt; ሪፖዚቶሪ ክሎን ለማድረግ፣ &lt;code&gt;cmake&lt;/code&gt; ኮምፓይል ለማድረግ እናሌሎች ፕሮግራሞችን መጫን ያስፈልጋል።&lt;/p&gt;</description></item><item><title>ስለተርመክስ</title><link>https://void.zero.et/blog/about-termux/</link><pubDate>Tue, 21 Jan 2025 06:47:30 +0000</pubDate><guid>https://void.zero.et/blog/about-termux/</guid><description>&lt;p&gt;ተርመክስ: ሊኑክስ ሲስተም በአንድሮይድ&lt;/p&gt;
+&lt;h2 id="ስለሊኑክስ-linux"&gt;ስለሊኑክስ (Linux)&lt;/h2&gt;
 &lt;p&gt;ከ 90% በላይ የሚሆኑ በአለማችን ያሉ ሱፐር ኮምፕዩተሮች አና ሰርቨሮችን የሚያንቀሳቅሰው ሊኑክስ ኦፕሬቲንግ ሲስተም ነው። ከ 45% በላይ የሚሆኑ የሶፍትዌር ዴቨሎፐሮች ሊኑክስ ላይ መስራት እንደሚመርጡ ይነገራል። ሊኑክስ ለቫይረስ ተጋላጭ አለመሆኑ፣ የተጠበቀ (secured) መሆኑ፣ እንዲሁም ኦፕን ሶርስ ሶፍትዌር(Open Source Software) መሆኑ ለዴስክቶፕ ተመራጭ ቢያደርገውም፣ በተለያዩ ምክኒያቶች በዴስክቶፕ ኮምፕዩተሮች ላይ ያለው ድርሻ አነስተኛ ነው። ሌላ ጊዜ ሊኑክስን ዴስክቶፕ ላይ እንዴት መጫን እንደምንችል እናያለን።&lt;/p&gt;
-&lt;h2 id=&#34;ሊኑክስ-እና-አንድሮይድ-ያላቸው-ዝምድና&#34;&gt;ሊኑክስ እና አንድሮይድ ያላቸው ዝምድና&lt;/h2&gt;
-&lt;p&gt;የአንድሮኢድ ኮር ሲስተም (ዋና ክፍል) የሊኑክስ &lt;a href=&#34;https://en.m.wikipedia.org/wiki/Kernel_(operating_system)&#34;&gt;ከርንልን&lt;/a&gt; ይጠቀማል። ይህም ማለት ግን እንደ ዴስክቶፕም ሆነ እንደ ሰርቨር የሊኑክስን ሙሉ አገልግሎት ማግኘት እንችላለን ማለት አይደለም። ​የአንድሮይድ አፕልኬሽኖች የሚጠቀሙት የ የራሳቸው ሌየር(layer) ስላለ እና የአንድሮይድ ደህንነተና (security) ሌሎች የአሰራር ሁኔታዎች (design) በቀጥታ ከከርንሉ ጋር መገናኘትን ስለሚያግዱ በአንድሮይድ ላይ የሊኒክስን ሙሉ አገልግሎት ማግኘት አንችልም።&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>ስለኒዮቪም</title>
-      <link>http://localhost:1313/blog/about-neovim/</link>
-      <pubDate>Sun, 19 Jan 2025 15:42:39 +0300</pubDate>
-      <guid>http://localhost:1313/blog/about-neovim/</guid>
-      <description>&lt;h1 id=&#34;ስለ-ኒዮቪም-neovim&#34;&gt;ስለ ኒዮቪም (neovim)&lt;/h1&gt;
+&lt;h2 id="ሊኑክስ-እና-አንድሮይድ-ያላቸው-ዝምድና"&gt;ሊኑክስ እና አንድሮይድ ያላቸው ዝምድና&lt;/h2&gt;
+&lt;p&gt;የአንድሮኢድ ኮር ሲስተም (ዋና ክፍል) የሊኑክስ &lt;a href="https://en.m.wikipedia.org/wiki/Kernel_(operating_system)"&gt;ከርንልን&lt;/a&gt; ይጠቀማል። ይህም ማለት ግን እንደ ዴስክቶፕም ሆነ እንደ ሰርቨር የሊኑክስን ሙሉ አገልግሎት ማግኘት እንችላለን ማለት አይደለም። ​የአንድሮይድ አፕልኬሽኖች የሚጠቀሙት የ የራሳቸው ሌየር(layer) ስላለ እና የአንድሮይድ ደህንነተና (security) ሌሎች የአሰራር ሁኔታዎች (design) በቀጥታ ከከርንሉ ጋር መገናኘትን ስለሚያግዱ በአንድሮይድ ላይ የሊኒክስን ሙሉ አገልግሎት ማግኘት አንችልም።&lt;/p&gt;</description></item><item><title>ስለኒዮቪም</title><link>https://void.zero.et/blog/about-neovim/</link><pubDate>Sun, 19 Jan 2025 15:42:39 +0300</pubDate><guid>https://void.zero.et/blog/about-neovim/</guid><description>&lt;h1 id="ስለ-ኒዮቪም-neovim"&gt;ስለ ኒዮቪም (neovim)&lt;/h1&gt;
 &lt;p&gt;ኒዮቪም ቫይ ከተባለ የሌጣ ጽሁፍ ማስተካከያ (Plain Text Editor) የመጣዉ እና በብዙ የኮምፒዉተር ባለሙያዎች ተመራጭ የሆነዉን ቪም የተሰኘዉን የቴክስት ኤዲተር መሰርት አድጎ የተሰራ ቴክስት ኤዲተር ነው።&lt;/p&gt;
 &lt;p&gt;ኒዮቪም ሞዳል ቴክስት ኤዲተር ነው። ይህም ማለት ለተለያዩ ተግባሮች የተለያዩ ሞዶች አሉት።&lt;/p&gt;
 &lt;p&gt;ኒዮቪምን በቀላሉ ፊቸሮችን (የሶፍትዌር ባህሪያት) መጨመር ማስቻሉ፣ እንደፈለግነው ማቀናበር (ኮንፊገር) መደረግ መቻሉ፣ ብዙ የፕለግኢን (ተጭማሪ የቅንብር ጥርቅሞች) አማራጪች መኖራቸው፣ በቲኒሽ የኮምፕዩተር አቅም ብዙ ነገሮችን ማሳካት መቻሉ ተመራጭ ያደርገዋል።&lt;/p&gt;
-&lt;img src=&#34;http://localhost:1313/images/about-neovim-1.gif&#34; alt=&#34;NeoNightmare&#34; width=&#34;300&#34;&gt;
-&lt;p&gt;ከሞከርነው በኋላም ኒዪቪምን መጠቀም ባንፈልግ እንኳን ስለ ቪም የሚኖረንን ግንዛቤ ሌሎች ቴክስት እዲተሮች ላይ መዋል መቻሉ ስለኒዮቪም ብናውቅ ይጠቅማል እንጂ አይጎዳም። ኒዮቪምን መጠቀም በጀመርን ጊዜ ሊያምታታ ይችላል። ቲኒሽ ከታገስነው ፤ ግማሽ ቀን ከበዛ 1 ቀን በጣምከበዛ ሳምንት ባልበለጠ ጊዜ፤  መልመድ እንችላን።&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>About Me</title>
-      <link>http://localhost:1313/about/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/about/</guid>
-      <description>&lt;p&gt;Hello! I&amp;rsquo;m &lt;strong&gt;Robel Abiye&lt;/strong&gt;, an experienced accountant with a passion for technology. On this blog, I share insights on both worlds.From &lt;strong&gt;accounting principles&lt;/strong&gt; to &lt;strong&gt;Script Kiddie Style hacking&lt;/strong&gt; solutions. Whether you&amp;rsquo;re looking for tips on &lt;strong&gt;taxation&lt;/strong&gt;, &lt;strong&gt;financial analysis&lt;/strong&gt;, or &lt;strong&gt;software development&lt;/strong&gt; for financial systems, you&amp;rsquo;ve come to the right place!&lt;/p&gt;
+&lt;img src="https://void.zero.et/images/about-neovim-1.gif" alt="NeoNightmare" width="300"&gt;
+&lt;p&gt;ከሞከርነው በኋላም ኒዪቪምን መጠቀም ባንፈልግ እንኳን ስለ ቪም የሚኖረንን ግንዛቤ ሌሎች ቴክስት እዲተሮች ላይ መዋል መቻሉ ስለኒዮቪም ብናውቅ ይጠቅማል እንጂ አይጎዳም። ኒዮቪምን መጠቀም በጀመርን ጊዜ ሊያምታታ ይችላል። ቲኒሽ ከታገስነው ፤ ግማሽ ቀን ከበዛ 1 ቀን በጣምከበዛ ሳምንት ባልበለጠ ጊዜ፤ መልመድ እንችላን።&lt;/p&gt;</description></item><item><title>About Me</title><link>https://void.zero.et/about/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://void.zero.et/about/</guid><description>&lt;p&gt;Hello! I&amp;rsquo;m &lt;strong&gt;Robel Abiye&lt;/strong&gt;, an experienced accountant with a passion for technology. On this blog, I share insights on both worlds.From &lt;strong&gt;accounting principles&lt;/strong&gt; to &lt;strong&gt;Script Kiddie Style hacking&lt;/strong&gt; solutions. Whether you&amp;rsquo;re looking for tips on &lt;strong&gt;taxation&lt;/strong&gt;, &lt;strong&gt;financial analysis&lt;/strong&gt;, or &lt;strong&gt;software development&lt;/strong&gt; for financial systems, you&amp;rsquo;ve come to the right place!&lt;/p&gt;
 &lt;hr&gt;
-&lt;h2 id=&#34;accounting&#34;&gt;Accounting&lt;/h2&gt;
-&lt;p&gt;With over 12 years of experience in accounting, I specialize in &lt;strong&gt;financial reporting&lt;/strong&gt;, &lt;strong&gt;tax accounting&lt;/strong&gt;,&lt;strong&gt;budgeting&lt;/strong&gt;and &lt;strong&gt;tax reporting&lt;/strong&gt;. Through my blog, I aim to share my accounting expreicances for professionals and beginners alike, while sharing practical tools and resources.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Contact Me</title>
-      <link>http://localhost:1313/contact/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/contact/</guid>
-      <description>&lt;p&gt;&lt;strong&gt;&lt;a href=&#34;mailto:rblabiye5@gmail.com&#34;&gt;rblabiye5@gmail.com&lt;/a&gt;&lt;/strong&gt;&lt;/p&gt;
-&lt;h2 id=&#34;social-media&#34;&gt;Social Media&lt;/h2&gt;
-&lt;p&gt;&lt;a href=&#34;https://www.linkedin.com/in/robel-abiye/&#34;&gt;LinkedIn&lt;/a&gt; -
-&lt;a href=&#34;https://www.github.com/RoarAbiye&#34;&gt;github&lt;/a&gt; -
-&lt;a href=&#34;https://www.reddit.com/u/RobelAbiye&#34;&gt;reddit&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Void.Zero</title>
-      <link>http://localhost:1313/home/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/home/</guid>
-      <description>A space where technology meets accounting, sharing insights in both fields.</description>
-    </item>
-  </channel>
-</rss>
+&lt;h2 id="accounting"&gt;Accounting&lt;/h2&gt;
+&lt;p&gt;With over 12 years of experience in accounting, I specialize in &lt;strong&gt;financial reporting&lt;/strong&gt;, &lt;strong&gt;tax accounting&lt;/strong&gt;,&lt;strong&gt;budgeting&lt;/strong&gt;and &lt;strong&gt;tax reporting&lt;/strong&gt;. Through my blog, I aim to share my accounting expreicances for professionals and beginners alike, while sharing practical tools and resources.&lt;/p&gt;</description></item><item><title>Contact Me</title><link>https://void.zero.et/contact/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://void.zero.et/contact/</guid><description>&lt;p&gt;&lt;strong&gt;&lt;a href="mailto:rblabiye5@gmail.com"&gt;rblabiye5@gmail.com&lt;/a&gt;&lt;/strong&gt;&lt;/p&gt;
+&lt;h2 id="social-media"&gt;Social Media&lt;/h2&gt;
+&lt;p&gt;&lt;a href="https://www.linkedin.com/in/robel-abiye/"&gt;LinkedIn&lt;/a&gt; -
+&lt;a href="https://www.github.com/RoarAbiye"&gt;github&lt;/a&gt; -
+&lt;a href="https://www.reddit.com/u/RobelAbiye"&gt;reddit&lt;/a&gt;&lt;/p&gt;</description></item><item><title>Void.Zero</title><link>https://void.zero.et/home/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://void.zero.et/home/</guid><description>A space where technology meets accounting, sharing insights in both fields.</description></item></channel></rss>

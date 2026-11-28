@@ -1,26 +1,11 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?>
-<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
-  <channel>
-    <title>Hugo on [∅:0] void.zero</title>
-    <link>http://localhost:1313/tags/hugo/</link>
-    <description>Recent content in Hugo on [∅:0] void.zero</description>
-    <generator>Hugo</generator>
-    <language>en</language>
-    <lastBuildDate>Mon, 23 Nov 2026 22:40:00 +0300</lastBuildDate>
-    <atom:link href="http://localhost:1313/tags/hugo/index.xml" rel="self" type="application/rss+xml" />
-    <item>
-      <title>Testing the Single Page Layout</title>
-      <link>http://localhost:1313/single/</link>
-      <pubDate>Mon, 23 Nov 2026 22:40:00 +0300</pubDate>
-      <guid>http://localhost:1313/single/</guid>
-      <description>&lt;p&gt;This is an introductory paragraph to check line height, readable column width, and default body font rendering on a single page.&lt;/p&gt;
-&lt;h2 id=&#34;section-heading-h2&#34;&gt;Section Heading (H2)&lt;/h2&gt;
-&lt;p&gt;Here is a paragraph with &lt;strong&gt;bold text&lt;/strong&gt;, &lt;em&gt;italic text&lt;/em&gt;, &lt;code&gt;inline code&lt;/code&gt;, and a &lt;a href=&#34;https://gohugo.io/&#34;&gt;sample link&lt;/a&gt;.&lt;/p&gt;
-&lt;h3 id=&#34;subheading-h3&#34;&gt;Subheading (H3)&lt;/h3&gt;
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>Hugo on [∅:0] void.zero</title><link>https://void.zero.et/tags/hugo/</link><description>Recent content in Hugo on [∅:0] void.zero</description><generator>Hugo</generator><language>en</language><lastBuildDate>Mon, 23 Nov 2026 22:40:00 +0300</lastBuildDate><atom:link href="https://void.zero.et/tags/hugo/index.xml" rel="self" type="application/rss+xml"/><item><title>Testing the Single Page Layout</title><link>https://void.zero.et/single/</link><pubDate>Mon, 23 Nov 2026 22:40:00 +0300</pubDate><guid>https://void.zero.et/single/</guid><description>&lt;p&gt;This is an introductory paragraph to check line height, readable column width, and default body font rendering on a single page.&lt;/p&gt;
+&lt;h2 id="section-heading-h2"&gt;Section Heading (H2)&lt;/h2&gt;
+&lt;p&gt;Here is a paragraph with &lt;strong&gt;bold text&lt;/strong&gt;, &lt;em&gt;italic text&lt;/em&gt;, &lt;code&gt;inline code&lt;/code&gt;, and a &lt;a href="https://gohugo.io/"&gt;sample link&lt;/a&gt;.&lt;/p&gt;
+&lt;h3 id="subheading-h3"&gt;Subheading (H3)&lt;/h3&gt;
 &lt;blockquote&gt;
 &lt;p&gt;&amp;ldquo;Simplicity is about subtracting the obvious and adding the meaningful.&amp;rdquo; — John Maeda&lt;/p&gt;
 &lt;/blockquote&gt;
-&lt;h4 id=&#34;lists&#34;&gt;Lists&lt;/h4&gt;
+&lt;h4 id="lists"&gt;Lists&lt;/h4&gt;
 &lt;ul&gt;
 &lt;li&gt;First unordered item&lt;/li&gt;
 &lt;li&gt;Second unordered item with a nested point
@@ -35,12 +20,9 @@
 &lt;li&gt;Second numbered step&lt;/li&gt;
 &lt;li&gt;Third numbered step&lt;/li&gt;
 &lt;/ol&gt;
-&lt;h4 id=&#34;code-block&#34;&gt;Code Block&lt;/h4&gt;
-&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;&#34;&gt;&lt;code class=&#34;language-python&#34; data-lang=&#34;python&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#66d9ef&#34;&gt;def&lt;/span&gt; &lt;span style=&#34;color:#a6e22e&#34;&gt;greet&lt;/span&gt;(name: str) &lt;span style=&#34;color:#f92672&#34;&gt;-&amp;gt;&lt;/span&gt; str:
-&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;    &lt;span style=&#34;color:#66d9ef&#34;&gt;return&lt;/span&gt; &lt;span style=&#34;color:#e6db74&#34;&gt;f&lt;/span&gt;&lt;span style=&#34;color:#e6db74&#34;&gt;&amp;#34;Hello, &lt;/span&gt;&lt;span style=&#34;color:#e6db74&#34;&gt;{&lt;/span&gt;name&lt;span style=&#34;color:#e6db74&#34;&gt;}&lt;/span&gt;&lt;span style=&#34;color:#e6db74&#34;&gt;!&amp;#34;&lt;/span&gt;
-&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;
-&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;print(greet(&lt;span style=&#34;color:#e6db74&#34;&gt;&amp;#34;Hugo&amp;#34;&lt;/span&gt;))
-&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;</description>
-    </item>
-  </channel>
-</rss>
+&lt;h4 id="code-block"&gt;Code Block&lt;/h4&gt;
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"&gt;&lt;code class="language-python" data-lang="python"&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;&lt;span style="color:#66d9ef"&gt;def&lt;/span&gt; &lt;span style="color:#a6e22e"&gt;greet&lt;/span&gt;(name: str) &lt;span style="color:#f92672"&gt;-&amp;gt;&lt;/span&gt; str:
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt; &lt;span style="color:#66d9ef"&gt;return&lt;/span&gt; &lt;span style="color:#e6db74"&gt;f&lt;/span&gt;&lt;span style="color:#e6db74"&gt;&amp;#34;Hello, &lt;/span&gt;&lt;span style="color:#e6db74"&gt;{&lt;/span&gt;name&lt;span style="color:#e6db74"&gt;}&lt;/span&gt;&lt;span style="color:#e6db74"&gt;!&amp;#34;&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;print(greet(&lt;span style="color:#e6db74"&gt;&amp;#34;Hugo&amp;#34;&lt;/span&gt;))
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;</description></item></channel></rss>
